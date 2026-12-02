@@ -52,7 +52,7 @@ Choose **Folder Access Guide…** from the menu bar to check access to a folder 
 
 The current release is for Apple silicon Macs running macOS 26 or later. Download [Convertr.zip](https://github.com/grphxdsign-ops/Convertr/releases/latest/download/Convertr.zip) (about 217 MB; it includes the conversion engines), open it in Finder, and drag `Convertr.app` to Applications.
 
-The v0.1.1 release is signed with Developer ID Application, notarized by Apple, and stapled. Open it normally from Applications; a first-launch Control-click override should not be needed. macOS may still request folder and Finder permissions.
+The latest release is signed with Developer ID Application, notarized by Apple, and stapled. Open it normally from Applications; a first-launch Control-click override should not be needed. macOS may still request folder and Finder permissions.
 
 ## License and notices
 
